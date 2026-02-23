@@ -1,0 +1,14 @@
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/bin/Debug/net8.0/NexusEventCore
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/bin/Debug/net8.0/NexusEventCore.deps.json
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/bin/Debug/net8.0/NexusEventCore.runtimeconfig.json
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/bin/Debug/net8.0/NexusEventCore.dll
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/bin/Debug/net8.0/NexusEventCore.pdb
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/obj/Debug/net8.0/NexusEventCore.GeneratedMSBuildEditorConfig.editorconfig
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/obj/Debug/net8.0/NexusEventCore.AssemblyInfoInputs.cache
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/obj/Debug/net8.0/NexusEventCore.AssemblyInfo.cs
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/obj/Debug/net8.0/NexusEventCore.csproj.CoreCompileInputs.cache
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/obj/Debug/net8.0/NexusEventCore.dll
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/obj/Debug/net8.0/refint/NexusEventCore.dll
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/obj/Debug/net8.0/NexusEventCore.pdb
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/obj/Debug/net8.0/NexusEventCore.genruntimeconfig.cache
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/obj/Debug/net8.0/ref/NexusEventCore.dll

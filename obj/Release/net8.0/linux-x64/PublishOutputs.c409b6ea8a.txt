@@ -1,0 +1,2 @@
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/bin/Release/net8.0/linux-x64/publish/NexusEventCore.pdb
+/home/luduranoficiall/TRABALHOS LD PROGRAMAÇÃO./NexusEventCore/bin/Release/net8.0/linux-x64/publish/NexusEventCore
